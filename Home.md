@@ -1,1 +1,1 @@
-Welcome to the CommunicationDB wiki!
+https://github.com/WitalijBukatkin/CommunicationDB/files/4498481/JavaEE.EJB.JSF.Tests.pdf
