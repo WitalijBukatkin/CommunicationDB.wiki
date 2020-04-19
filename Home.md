@@ -1,1 +1,1 @@
-https://github.com/WitalijBukatkin/CommunicationDB/files/4498481/JavaEE.EJB.JSF.Tests.pdf
+[Task Description](https://github.com/WitalijBukatkin/CommunicationDB/wiki/Task-Description
